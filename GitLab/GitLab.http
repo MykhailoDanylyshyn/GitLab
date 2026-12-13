@@ -1,0 +1,6 @@
+@GitLab_HostAddress = http://localhost:5078
+
+GET {{GitLab_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
